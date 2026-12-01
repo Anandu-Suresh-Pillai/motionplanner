@@ -1,0 +1,42 @@
+{"UR5e": {
+    "DH_PARAMETERS": {
+        "d1": 0.162518205,
+        "a2": -0.404406976,
+        "a3": -0.388606799,
+        "d4": 0.076165329,
+        "d5": 0.099638845,
+        "d6": 0.099544676
+    },
+
+    "theta_offset": [
+        3.606786883e-08,
+        -0.311794493,
+        6.455276651,
+        0.139702001,
+        1.547929002e-06,
+        -4.776773582e-07
+    ],
+
+    "alpha_offset": [
+        3.687152341e-05,
+        0.001461696,
+        -0.000956418,
+        -0.000365575,
+        0.000596151,
+        0.0
+    ],
+
+    "ik_wrist_singularity_threshold": 1.0e-9,
+    "ik_shoulder_singularity_threshold_m": 0.001,
+    "ik_sine_singularity_threshold": 0.069756,
+
+    "max_joint_velocity": 1,
+    "max_joint_acceleration": 1,
+    "upper_joint_limit": 6.28,
+    "lower_joint_limit": -6.28,
+
+    "lookahead_time": 0.04,
+    "servo_gain": 300,
+    "servo_execution_interval": 2
+}
+}
