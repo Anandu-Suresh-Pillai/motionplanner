@@ -50,5 +50,57 @@
     "lookahead_time": 0.04,
     "servo_gain": 300,
     "servo_execution_interval": 2
-}
+},
+
+    "UR12e": {
+
+        "DH_PARAMETERS": {
+            "d1": 0.1807,
+            "a2": -0.6127,
+            "a3": -0.57155,
+            "d4": 0.17415,
+            "d5": 0.11985,
+            "d6": 0.11655
+        },
+
+        "enable_calibration": false,
+
+        "d1_offset": 0.0000477514,
+        "a2_offset": 0.4731817905,
+        "a3_offset": 0.0005052978,
+        "d4_offset": -0.428609438,
+        "d5_offset": -0.0001851934,
+        "d6_offset": -0.0010424364,
+
+        "theta_offset": [
+            -1.1798375095005767e-07,
+            1.3408551658942676,
+            4.946229381545133,
+            -0.00389625644638765,
+            7.052110933183225e-07,
+            -1.0358408376182071e-07
+        ],
+
+        "alpha_offset": [
+            -0.000455318,
+            0.0017292081332560565,
+            0.005201320157643889,
+            -0.0005659423,
+            -0.0002998406,
+            0.0
+        ],
+
+        "ik_wrist_singularity_threshold": 1.0e-9,
+        "ik_shoulder_singularity_threshold_m": 0.001,
+        "ik_sine_singularity_threshold": 0.069756,
+
+        "max_joint_velocity": 1,
+        "max_joint_acceleration": 1,
+        "upper_joint_limit": 6.28,
+        "lower_joint_limit": -6.28,
+
+        "lookahead_time": 0.04,
+        "servo_gain": 300,
+        "servo_execution_interval": 2
+    }
 }
