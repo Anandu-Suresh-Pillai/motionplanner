@@ -12,12 +12,12 @@ class Config{
 
     //cpp intialises based on declaration order
     nlohmann::json  data_container;
-    const double d1;
-    const double a2;
-    const double a3;
-    const double d4;
-    const double d5;
-    const double d6;
+    double d1;
+    double a2;
+    double a3;
+    double d4;
+    double d5;
+    double d6;
     const double ik_wrist_singularity_threshold;
     const double ik_shoulder_singularity_threshold_m;
     const double ik_sine_singularity_threshold;
@@ -30,8 +30,15 @@ class Config{
     const double lookahead_time;
     const double servo_gain;
     const double servo_execution_interval;
-    const Eigen::Matrix<double,1,6> alpha_offset;
-    const Eigen::Matrix<double,1,6> theta_offset;
+    const std::vector<double> alpha_offset;
+    const std::vector<double> theta_offset;
+    double d1_offset = 0;
+    double a2_offset = 0;
+    double a3_offset = 0;
+    double d4_offset = 0;
+    double d5_offset = 0;
+    double d6_offset = 0;
+    bool enable_calibration = false;
     //const double servo_sampling_interval;
 
     
@@ -40,6 +47,9 @@ class Config{
 
     std::vector<double> read_offsets(const std::string &manipulator_name,
     const std::string &firstkey,const std::string &secondkey);
+
+
+    void modify_params();
 
     Config(const std::string &config_file_path , const std::string &manipulator_name);
 

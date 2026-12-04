@@ -1,0 +1,23 @@
+    //handling intial and final joint angles being the same
+    if(delta.cwiseAbs().maxCoeff()<1e-6){
+
+        std::vector<double> init_final_equal(initial_joint_angles.data(), initial_joint_angles.data()+initial_joint_angles.size());
+
+        planned_path.push_back(init_final_equal);
+        return true;
+    }
+
+
+               if(is_within_joint_limits(target,config.upper_joint_limit,config.lower_joint_limit)){
+
+            double current_distance = angular_offset_l2(initial_joint_angles,target);
+            if (current_distance<min){
+
+                min =  current_distance;
+                min_index = i;
+            }
+        }
+
+        std::vector<double> out(next_joint_angles.data(), next_joint_angles.data()+next_joint_angles.size());
+
+        planned_path.push_back(out);

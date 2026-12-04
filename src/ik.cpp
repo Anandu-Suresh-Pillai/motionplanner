@@ -180,6 +180,16 @@ Eigen::Matrix<double,4,6> solUR5ik(const Eigen::Vector3d &pose, const Eigen::Mat
                 ur5e_ik(k,4) = theta5;
                 ur5e_ik(k,5) = theta6;
 
+
+                if(config.enable_calibration){
+
+                std::vector<double> offset = config.theta_offset;
+
+                ur5e_ik.row(k) = ur5e_ik.row(k) - vectortoeigen(offset);
+
+
+                }
+                
                 k += 1;
             }
         }

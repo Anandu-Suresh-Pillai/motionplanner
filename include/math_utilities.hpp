@@ -11,3 +11,5 @@ double angular_offset_l1(Eigen::Matrix<double,1,6> &current, Eigen::Matrix<doubl
 double angular_offset_l2(Eigen::Matrix<double,1,6> &current, Eigen::Matrix<double,1,6> &target);
 
 void wrap_angles(Eigen::Matrix<double,1,6> &t);
+
+Eigen::Matrix<double,1,6> vectortoeigen(std::vector<double> &a);
